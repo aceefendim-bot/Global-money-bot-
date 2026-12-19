@@ -1,0 +1,26 @@
+{
+  "niches": [
+    "best AI automation tools for business 2026",
+    "top passive income AI workflows",
+    "best no-code SaaS builders for startups",
+    "AI productivity prompts for entrepreneurs"
+  ],
+  "affiliate_links": [
+    {
+      "name": "Make.com Automation",
+      "keyword": "automation",
+      "url": "https://make.com"
+    },
+    {
+      "name": "ElevenLabs AI Voice",
+      "keyword": "voice",
+      "url": "https://elevenlabs.io"
+    },
+    {
+      "name": "Systeme.io Funnel Builder",
+      "keyword": "funnel",
+      "url": "https://systeme.io"
+    }
+  ],
+  "auto_run_hours": 6
+}

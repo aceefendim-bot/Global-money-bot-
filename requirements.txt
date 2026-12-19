@@ -1,0 +1,7 @@
+starlette
+uvicorn
+httpx
+fpdf2
+apscheduler
+python-dotenv
+python-multipart
